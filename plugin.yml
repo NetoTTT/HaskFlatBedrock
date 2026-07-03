@@ -1,0 +1,11 @@
+name: HaskFlatBedrock
+version: 1.0.0
+main: com.hask.flatbedrock.HaskFlatBedrock
+author: HaskDev
+description: Aplaina bedrock em Y=0 - complemento para Multiverse
+
+commands:
+  flatbedrock:
+    description: Gerencia bedrock plano
+    usage: /flatbedrock fix <mundo>
+    aliases: [fbr]
